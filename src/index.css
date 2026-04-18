@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  /* Culori Dark Mode Premium (Calde) */
+  --color-brand-crem: #f8f3f0;
+  --color-brand-maro: #321e10;
+  --color-brand-portocaliu: #e07b39;
+  --color-brand-galben: #fcd06a;
+  
+  /* NOU: Fundaluri pentru Dark Mode */
+  --color-dark-bg: #1a1614;       /* Un maro foarte închis, aproape negru */
+  --color-dark-surface: #26211e;  /* Suprafață pentru carduri */
+  --color-dark-border: #3d3530;   /* Borduri subtile */
+
+  --font-serif: "Playfair Display", serif;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+  --animate-float: float 3s ease-in-out infinite;
+}
+/* Forțăm Tailwind v4 să recunoască modul Dark bazat pe clasă */
+@variant dark (&:where(.dark, .dark *));
